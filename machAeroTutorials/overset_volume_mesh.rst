@@ -110,10 +110,10 @@ families
 
 
 .. note::
-    To understand what domain the index in ``BC`` refers to, you need to sort the domains alphabetically in ascending order 
+    To understand what domain the index in ``BC`` refers to, you need to sort the domains alphabetically in ascending order
     (just click on ``Name`` in the domain list in Pointwise). The domain at the top will be index 1.
-    Please note, Pointwise uses numerical ordering where as pyHyp uses 
-    `lexicographical <https://stackoverflow.com/questions/45950646/what-is-lexicographical-order>`_\  ordering. 
+    Please note, Pointwise uses numerical ordering where as pyHyp uses
+    `lexicographical <https://stackoverflow.com/questions/45950646/what-is-lexicographical-order>`_\  ordering.
     If you pad all numbers with leading zeros, this is not an issue.
 
 
